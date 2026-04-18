@@ -1,0 +1,8 @@
+flask
+pymongo
+flask-pymongo
+werkzeug
+cryptography
+gunicorn
+python-dotenv
+dnspython
